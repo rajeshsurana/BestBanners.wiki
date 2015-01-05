@@ -1,6 +1,6 @@
 # Welcome to the BestBanners wiki!
 
-> In the senior year of under-graduation, I was awarded as BEST ADVERTISING AGENCY in “THE THIRD SIDE” (2010-11), a simulation of brand management organized by Rotaract club of WCE Sangli. 
+In the senior year of under-graduation, I was awarded as BEST ADVERTISING AGENCY in “THE THIRD SIDE” (2010-11), a simulation of brand management organized by Rotaract club of WCE Sangli. 
 
 Some of the posters, banners and pamphlets that I created...
 ## 1. Maverick Newspaper Advertisement
